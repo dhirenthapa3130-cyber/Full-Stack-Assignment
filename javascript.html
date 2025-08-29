@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JavaScript | Dhirendra Thapa</title>
+<style>
+  body { font-family: 'Poppins', sans-serif; background: #fff; color: #333; padding: 2rem; max-width: 900px; margin: auto; }
+  h1 { text-align: center; color: #2575fc; }
+  h3 { color: #444; margin-top: 1rem; }
+  p { margin: 0.5rem 0; line-height: 1.6; }
+  nav a { margin-right: 15px; color: #2575fc; text-decoration: none; font-weight: bold; }
+  nav a:hover { color: #ff7f50; }
+  button { margin-top: 1rem; padding: 10px 20px; font-size: 1rem; cursor: pointer; background-color: #2575fc; color: #fff; border: none; border-radius: 5px; }
+  button:hover { background-color: #ff7f50; }
+  #output { margin-top: 1rem; font-weight: bold; color: #ff4081; }
+</style>
+</head>
+<body>
+  <h1>JavaScript</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="html.html">HTML</a>
+    <a href="css.html">CSS</a>
+    <a href="bootstrap.html">Bootstrap</a>
+    <a href="fullstack.html">Full Stack</a>
+  </nav>
+
+  <h3>Introduction</h3>
+  <p>JavaScript is the default Web language in the area of adding interactivity and dynamism to Web sites. Whereas HTML provides the framework and CSS the skin, JavaScript is the one that allows the pages to react to clicking, form submission, or quirky effects.</p>
+
+  <h3>Role</h3>
+  <p>Role is basically what enables a site to respond to you in real-time; clicking, checking the form, retrieving new information, and changing content without having to load the entire page again.</p>
+
+  <!-- Interactive JS Example -->
+  <h3>Try it Yourself:</h3>
+  <p>Click the button to see JavaScript in action:</p>
+  <button onclick="showMessage()">Click Me!</button>
+  <div id="output"></div>
+
+  <script>
+    function showMessage() {
+      const now = new Date();
+      document.getElementById('output').innerText = 
+        "Hello! JavaScript is running. Current time: " + now.toLocaleTimeString();
+    }
+  </script>
+</body>
+</html>
